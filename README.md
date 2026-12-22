@@ -29,7 +29,7 @@ flowchart LR
 
 ## Quick start
 
-Requires Node.js 20 or later.
+Requires Node.js 22 or later.
 
 ```sh
 git clone https://github.com/hridambasu/supply-chain-traceability.git
